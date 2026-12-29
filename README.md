@@ -1,10 +1,16 @@
 # atlas-090-spectrum
 
-GPU-accelerated cross-platform spectrum analyzer
+**Frequency probe** · Inspect stereo or mid-side frequency bands.
+
+![Atlas 090 Frequency probe CLAP editor with Low, High, Smooth and Focus controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [tadmn/spectrum](https://github.com/tadmn/spectrum) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — GPU-accelerated cross-platform spectrum analyzer
 
 ## Download (Linux & macOS CLAP)
 
